@@ -19,7 +19,7 @@ export PYCURL_SSL_LIBRARY=openssl
 export LDFLAGS=-L/usr/local/opt/openssl/lib;export CPPFLAGS=-I/usr/local/opt/openssl/include;pip install pycurl --compile --no-cache-dir
 
 pip install git+https://osm.etsi.org/gerrit/osm/osmclient
-``
+```
 
 ## Configuration
 
