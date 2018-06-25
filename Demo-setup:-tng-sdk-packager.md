@@ -53,3 +53,14 @@ curl -X POST -v -H "Content-Type: multipart/form-data" \
     -F package="@de.upb.generated-project.0.1.tgo" \
     http://127.0.0.1:5099/api/v1/packages
 ```
+
+# Helper
+
+## Restart emulator container
+```sh
+# stop
+docker stop vim-emu
+# start
+docker run --name vim-emu -t -d --rm --privileged --pid='host' --network=netOSM -v /var/run/docker.sock:/var/run/docker.sock vim-emu-img python examples/osm_default_daemon_topology_2_pop.py
+
+```
