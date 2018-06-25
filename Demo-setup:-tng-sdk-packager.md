@@ -56,11 +56,31 @@ curl -X POST -v -H "Content-Type: multipart/form-data" \
 
 # Helper
 
-## Restart emulator container
+## vim-emu bare metal execution and attachment
+```sh
+# start emulator
+sudo python vim-emu/examples/osm_default_daemon_topology_2_pop.py
+
+# attach emulator as vim
+osm vim-create --user username --password password --auth_url http://fgcn-osm1.cs.upb.de:6001/v2.0 --tenant tenantName --account_type openstack --name emu-vim1
+```
+
+**ATTENTION: The VirtualBox VM will need an interface with static IP to do this.**
+
+## accessing the service
+
+```sh
+# get proxy ip
+docker inspect mn.dc1_demo8.default-vnf2.2.vdu01
+
+# download video
+curl -x http://172.17.0.4:3128 20.0.0.2:8899/bunny.mp4 > /dev/null
+```
+
+## Restart emulator container (not used)
 ```sh
 # stop
 docker stop vim-emu
 # start
 docker run --name vim-emu -t -d --rm --privileged --pid='host' --network=netOSM -v /var/run/docker.sock:/var/run/docker.sock vim-emu-img python examples/osm_default_daemon_topology_2_pop.py
-
 ```
