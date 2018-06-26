@@ -84,3 +84,7 @@ docker stop vim-emu
 # start
 docker run --name vim-emu -t -d --rm --privileged --pid='host' --network=netOSM -v /var/run/docker.sock:/var/run/docker.sock vim-emu-img python examples/osm_default_daemon_topology_2_pop.py
 ```
+
+## Emulator Dashboard
+
+* http://fgcn-osm1.cs.upb.de:5001/dashboard/index_upb.html
