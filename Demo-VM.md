@@ -3,6 +3,7 @@
 * Xubuntu 18.04
 * User: tango
 * Pwd: tango
+* Check details in this issue: https://github.com/CN-UPB/demo-multi-platform-nfv-sdk/issues/9
 
 ### Interface
 
@@ -19,4 +20,13 @@ export CATALOGUE_URL=127.0.0.1
 # environment to configure osmclient
 export OSM_HOSTNAME=127.0.0.1
 export OSM_SOL005=True
+```
+
+### Containernet setup
+
+* Replace `iproute` with `iproute2` in `util/install.sh` on 18.04
+* Install backports as package not via pip:
+```
+sudo pip uninstall backports.ssl-match-hostname
+sudo apt-get install python-backports.ssl-match-hostname
 ```
