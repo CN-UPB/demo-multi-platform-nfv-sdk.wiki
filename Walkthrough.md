@@ -32,6 +32,10 @@ Start virtualenv: `source venv-tng-sdk/bin/activate`
 * Log in using `admin` as user and password
 
 ## Package push
+`./tng-push eu.5gtango.generated-project.0.1.tgo`
+
+or
+
 ```
 curl -X POST -v -H "Content-Type: multipart/form-data" \
     -F package="@eu.5gtango.generated-project.0.1.tgo" \
