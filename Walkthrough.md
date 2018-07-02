@@ -13,6 +13,7 @@ Start virtualenv: `source venv-tng-sdk/bin/activate`
   * proxy-squid-img
   * l4fw-socat-img
   * http-apache-img
+* Download and unzip
 
 ## Project status
 * `cd Downloads`
@@ -36,3 +37,14 @@ curl -X POST -v -H "Content-Type: multipart/form-data" \
     -F package="@eu.5gtango.generated-project.0.1.tgo" \
     http://127.0.0.1:5099/api/v1/packages
 ```
+
+## OSM instantiation
+* Important: Instantiate as `demo1`
+* Quickly switch to emulator dashboard (bookmarked)
+
+## Start the service
+* `./chrome_with_proxy.sh`
+
+## Stop demo and clean up
+* OSM dashboard: Stop NS instance (trash can)
+* Stop vim-emu (Ctrl+C)
