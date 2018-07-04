@@ -7,6 +7,11 @@ To upload packages we depend on `osmclient` which is by default installed togeth
 ### Ubuntu
 
 ```sh
+# install missing packages
+sudo apt install python3-dev
+sudo pip uninstall backports.ssl-match-hostname
+sudo apt-get install python-backports.ssl-match-hostname
+sudo apt-get install libcurl4-openssl-dev
 # (may be incomplete)
 pip install git+https://osm.etsi.org/gerrit/osm/osmclient
 ```
