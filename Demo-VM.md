@@ -30,3 +30,7 @@ export OSM_SOL005=True
 sudo pip uninstall backports.ssl-match-hostname
 sudo apt-get install python-backports.ssl-match-hostname
 ```
+
+### OSM installation
+
+https://osm.etsi.org/wikipub/index.php/OSM_Release_FOUR#Default_installation_procedure
