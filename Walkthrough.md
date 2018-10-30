@@ -9,7 +9,7 @@ Start virtualenv: `source venv-tng-sdk/bin/activate`
 # Walkthrough
 ## Descriptor generation
 * Open descriptor generator Firefox bookmark
-* Add VNFs: (**TODO: set as default for demo**)
+* Add VNFs:
   * proxy-squid-img
   * l4fw-socat-img
   * http-apache-img
