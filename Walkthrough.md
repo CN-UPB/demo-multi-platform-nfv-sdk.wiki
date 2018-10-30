@@ -25,6 +25,7 @@ Start virtualenv: `source venv-tng-sdk/bin/activate`
 * Start packager: `tng-pkg -s -v`
 
 ## Start emulator
+* `cd`
 * `sudo python vim-emu/examples/osm_default_daemon_topology_2_pop.py`
 
 ## OSM
