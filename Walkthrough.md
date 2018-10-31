@@ -44,6 +44,7 @@ curl -X POST -v -H "Content-Type: multipart/form-data" \
 ```
 
 ## OSM instantiation
+* Open emulator dashboard: Should show 2 PoPs and no running containers
 * Important: Instantiate as `demo1`
 * Quickly switch to emulator dashboard (bookmarked)
 
