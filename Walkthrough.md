@@ -1,5 +1,5 @@
 # Setup
-Attach VIM to OSM, using static IP: 
+Attach VIM to OSM, using static IP (only necessary once): 
 ```
 osm vim-create --user username --password password --auth_url http://192.168.222.1:6001/v2.0 --tenant tenantName --account_type openstack --name emu-vim1
 ```
