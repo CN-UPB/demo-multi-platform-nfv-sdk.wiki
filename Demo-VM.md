@@ -33,4 +33,24 @@ sudo apt-get install python-backports.ssl-match-hostname
 
 ### OSM installation
 
-https://osm.etsi.org/wikipub/index.php/OSM_Release_FOUR#Default_installation_procedure
+If OSM was previously already installed but isn't working properly anymore, remove it with 
+
+```bash
+wget https://osm-download.etsi.org/ftp/osm-4.0-four/install_osm.sh
+chmod +x install_osm.sh
+./install_osm.sh --uninstall
+```
+
+It might also be necessary to [prune previous Docker images and volumes](https://docs.docker.com/config/pruning/#prune-everything) (CAREFUL: this command deletes ALL Docker images, containers, and volumes on the machine!):
+
+```bash
+docker system prune -a --volumes
+```
+
+Install OSM as described on the [website](https://osm.etsi.org/wikipub/index.php/OSM_Release_FOUR#Default_installation_procedure):
+
+```bash
+wget https://osm-download.etsi.org/ftp/osm-4.0-four/install_osm.sh
+chmod +x install_osm.sh
+./install_osm.sh 2>&1 | tee osm_install_log.txt
+```
