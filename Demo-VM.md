@@ -55,6 +55,13 @@ chmod +x install_osm.sh
 ./install_osm.sh 2>&1 | tee osm_install_log.txt
 ```
 
+Attach vim-emu as VIM to OSM, using static IP:
+```
+osm vim-create --user username --password password --auth_url http://192.168.222.1:6001/v2.0 --tenant tenantName --account_type openstack --name emu-vim1
+```
+
+Should be listed when calling `osm vim-list`
+
 ### Installation of demo VNFs
 
 After checking out this demo repository:
