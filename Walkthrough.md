@@ -7,12 +7,16 @@ osm vim-create --user username --password password --auth_url http://192.168.222
 Start virtualenv: `source venv-tng-sdk/bin/activate`
 
 # Walkthrough
+
+* Start by having a look at the [demo slides](https://github.com/CN-UPB/demo-multi-platform-nfv-sdk/blob/master/slides/video-slides.pptx).
+
 ## Descriptor generation
 * Open descriptor generator Firefox bookmark
 * Add VNFs:
   * proxy-squid-img
   * l4fw-socat-img
   * http-apache-img
+* See the generated 5GTANGO _and_ OSM descriptors (incl. generated vLinks, VNF-FG, ...)
 * Download and unzip
 
 ## Project status
@@ -53,4 +57,8 @@ curl -X POST -v -H "Content-Type: multipart/form-data" \
 
 ## Stop demo and clean up
 * OSM dashboard: Stop NS instance (trash can)
+  * Show vim-emu dashboard: Containers are being stopped
+  * Video stream doesn't work anymore
 * Stop vim-emu (Ctrl+C)
+* Remove NSD and VNFD packages in OSM
+* Remove downloaded descriptors
