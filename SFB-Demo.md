@@ -1,37 +1,50 @@
-Assumption: OSMr5 installed, vim-emu Docker container build with name `vim-emu-img`:
+Assumption: OSMr5 installed without vim-emu. vim-emu repo and this repo cloned.
 
+### Prepare
+Attention: See in which folders each command needs to be executed!
+#### Build VNF containers
 ```
-vim-emu$ docker build -t vim-emu-img .
+~/demo-multi-platform-nfv-sdk/vnfs$ ./build.sh
 ```
-## Walkthrough
 
-The following is executed in `demo-multi-platform-nfv-sdk/scripts/`
+#### Package VNFDs and NSDs for on-boarding
+```
+~/demo-multi-platform-nfv-sdk/osm-demo-service-cdn$ ./pack.sh
+```
 
-### Start Emulator and add VIM
+#### Build vim-emu container from latest code
+```
+~/vim-emu$ docker build -t vim-emu-img .
+```
+### Walkthrough
+
+The following is executed in `~/demo-multi-platform-nfv-sdk/scripts/`
+
+#### Start Emulator and add VIM
 ```
 ./sfb_start_emulator.sh
 ```
-### On-board service
+#### On-board service
 ```
 ./sfb_onboard.sh
 ```
 
-### Instantiate
+#### Instantiate
 ```
 ./sfb_instantiate.sh
 ```
 
-### Terminate
+#### Terminate
 ```
 ./sfb_terminate.sh
 ```
 
-### Delete service NSD, VNFDs etc.
+#### Delete service NSD, VNFDs etc.
 ```
 ./sfb_delete_artefacts.sh
 ```
 
-### Stop Emulator and remove VIM
+#### Stop Emulator and remove VIM
 ```
 ./sfb_stop_emulator.sh
 ```
