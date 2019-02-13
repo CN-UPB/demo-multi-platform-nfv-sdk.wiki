@@ -41,7 +41,7 @@ The following is executed in `~/demo-multi-platform-nfv-sdk/scripts/`
 
 #### Use the service
 ```
-./chrome_with_proxy.py
+./access_service.py
 ```
 
 #### Terminate
