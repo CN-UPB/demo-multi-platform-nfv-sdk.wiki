@@ -32,6 +32,9 @@ The following is executed in `~/demo-multi-platform-nfv-sdk/scripts/`
 ```
 
 #### Instantiate
+
+**Attention:** Service instance name must be `service1 ` to not break the service access script to start the browser.
+
 ```
 ./sfb_instantiate.sh
 ```
