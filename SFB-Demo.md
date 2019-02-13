@@ -1,5 +1,7 @@
 Assumption: OSMr5 installed without vim-emu. vim-emu repo and this repo cloned.
 
+Related issue (debugging OSM descriptors): [here](https://github.com/sonata-nfv/son-emu/issues/297)
+
 ### Prepare
 Attention: See in which folders each command needs to be executed!
 #### Build VNF containers
