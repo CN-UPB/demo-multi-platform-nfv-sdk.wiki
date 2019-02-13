@@ -18,12 +18,12 @@ The following is executed in `demo-multi-platform-nfv-sdk/scripts/`
 
 ### Instantiate
 ```
-TODO
+./sfb_instantiate.sh
 ```
 
 ### Terminate
 ```
-TODO
+./sfb_terminate.sh
 ```
 
 ### Delete service NSD, VNFDs etc.
