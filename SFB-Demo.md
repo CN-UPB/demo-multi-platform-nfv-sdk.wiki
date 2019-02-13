@@ -3,12 +3,35 @@ Assumption: OSMr5 installed, vim-emu Docker container build with name `vim-emu-i
 ```
 vim-emu$ docker build -t vim-emu-img .
 ```
-## Start Emulator and add VIM
+## Walkthrough
 
-## On-board service
+The following is executed in `demo-multi-platform-nfv-sdk/scripts/`
 
-## Instantiate
+### Start Emulator and add VIM
+```
+./sfb_start_emulator.sh
+```
+### On-board service
+```
+TODO
+```
 
-## Remove service
+### Instantiate
+```
+TODO
+```
 
-## Stop Emulator and remove VIM
+### Terminate
+```
+TODO
+```
+
+### Remove service
+```
+TODO
+```
+
+### Stop Emulator and remove VIM
+```
+./sfb_stop_emulator.sh
+```
