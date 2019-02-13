@@ -13,7 +13,7 @@ The following is executed in `demo-multi-platform-nfv-sdk/scripts/`
 ```
 ### On-board service
 ```
-TODO
+./sfb_onboard.sh
 ```
 
 ### Instantiate
@@ -26,9 +26,9 @@ TODO
 TODO
 ```
 
-### Remove service
+### Delete service NSD, VNFDs etc.
 ```
-TODO
+./sfb_delete_artefacts.sh
 ```
 
 ### Stop Emulator and remove VIM
