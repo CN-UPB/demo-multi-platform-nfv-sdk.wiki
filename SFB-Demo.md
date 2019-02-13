@@ -36,6 +36,11 @@ The following is executed in `~/demo-multi-platform-nfv-sdk/scripts/`
 ./sfb_instantiate.sh
 ```
 
+#### Use the service
+```
+./chrome_with_proxy.py
+```
+
 #### Terminate
 ```
 ./sfb_terminate.sh
