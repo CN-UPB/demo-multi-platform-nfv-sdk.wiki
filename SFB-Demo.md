@@ -32,9 +32,7 @@ If not done before.
 
 **Attention:** Service instance name must be `service1 ` to not break the service access script to start the browser.
 
-```
-./sfb_instantiate.sh
-```
+
 
 ### Walkthrough
 
@@ -63,14 +61,16 @@ docker logs -f vim-emu
 **Attention:** Service instance name must be `service1 ` to not break the service access script to start the browser.
 
 1. Show VNF and NS structure
-1. Instantiate NS while showing emulator dashboard
+1. Instantiate NS
+1. Access service: `./access_service.py` (in `demo-multi-platform-nfv-sdk/scripts`)
+1. Terminate service
 
-#### Use the service
+Alternatively, instantiation and termination via CLI:
+
 ```
-./access_service.py
+./sfb_instantiate.sh
 ```
 
-#### Terminate
 ```
 ./sfb_terminate.sh
 ```
