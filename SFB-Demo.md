@@ -52,6 +52,12 @@ Show empty emulated network:
 watch docker exec vim-emu vim-emu compute list
 ```
 
+Optional: Show vim-emu logs as service is instantiated:
+
+```bash
+docker logs -f vim-emu
+```
+
 #### In OSM GUI
 
 **Attention:** Service instance name must be `service1 ` to not break the service access script to start the browser.
