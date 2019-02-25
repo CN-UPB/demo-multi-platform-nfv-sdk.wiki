@@ -46,6 +46,12 @@ The following is executed in `~/demo-multi-platform-nfv-sdk/scripts/`
 ./sfb_start_emulator.sh
 ```
 
+Show empty emulated network:
+
+```bash
+watch docker exec vim-emu vim-emu compute list
+```
+
 #### In OSM GUI
 
 **Attention:** Service instance name must be `service1 ` to not break the service access script to start the browser.
@@ -63,12 +69,15 @@ The following is executed in `~/demo-multi-platform-nfv-sdk/scripts/`
 ./sfb_terminate.sh
 ```
 
-#### Delete service NSD, VNFDs etc.
-```
-./sfb_delete_artefacts.sh
-```
-
 #### Stop Emulator and remove VIM
 ```
 ./sfb_stop_emulator.sh
+```
+
+### Final cleanup
+
+Removing all artifacts requires new onboarding
+
+```
+./sfb_delete_artefacts.sh
 ```
