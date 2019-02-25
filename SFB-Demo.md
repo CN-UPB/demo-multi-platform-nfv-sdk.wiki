@@ -51,7 +51,7 @@ The following is executed in `~/demo-multi-platform-nfv-sdk/scripts/`
 **Attention:** Service instance name must be `service1 ` to not break the service access script to start the browser.
 
 1. Show VNF and NS structure
-1. Instantiate NS
+1. Instantiate NS while showing emulator dashboard
 
 #### Use the service
 ```
