@@ -18,15 +18,12 @@ Attention: See in which folders each command needs to be executed!
 ```
 ~/vim-emu$ docker build -t vim-emu-img .
 ```
-### Walkthrough
+
+#### On-board service
 
 The following is executed in `~/demo-multi-platform-nfv-sdk/scripts/`
+If not done before.
 
-#### Start Emulator and add VIM
-```
-./sfb_start_emulator.sh
-```
-#### On-board service
 ```
 ./sfb_onboard.sh
 ```
@@ -38,6 +35,23 @@ The following is executed in `~/demo-multi-platform-nfv-sdk/scripts/`
 ```
 ./sfb_instantiate.sh
 ```
+
+### Walkthrough
+
+#### Start Emulator and add VIM
+
+The following is executed in `~/demo-multi-platform-nfv-sdk/scripts/`
+
+```
+./sfb_start_emulator.sh
+```
+
+#### In OSM GUI
+
+**Attention:** Service instance name must be `service1 ` to not break the service access script to start the browser.
+
+1. Show VNF and NS structure
+1. Instantiate NS
 
 #### Use the service
 ```
