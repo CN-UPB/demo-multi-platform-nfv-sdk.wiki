@@ -11,7 +11,7 @@ Start virtualenv: `source venv-tng-sdk/bin/activate`
 * Start by having a look at the [demo slides](https://github.com/CN-UPB/demo-multi-platform-nfv-sdk/blob/master/slides/video-slides.pptx).
 
 ## Descriptor generation
-* Open descriptor generator Firefox bookmark
+* Open descriptor generator Firefox bookmark: https://sonata-nfv.github.io/tng-sdk-descriptorgen/
 * Add VNFs:
   * proxy-squid-img
   * l4fw-socat-img
